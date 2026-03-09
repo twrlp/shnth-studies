@@ -1,0 +1,6 @@
+[submodule "shbobo"]
+	path = reference/shbobo
+	url = git@github.com:twrlp/shbobo.git
+[submodule "reference/shbobo-studies"]
+	path = reference/shbobo-studies
+	url = git@github.com:montoyamoraga/shbobo-studies.git
