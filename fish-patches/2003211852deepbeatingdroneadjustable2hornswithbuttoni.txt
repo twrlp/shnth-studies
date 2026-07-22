@@ -1,0 +1,2 @@
+(left(right(horn(lights(wheele(majorc)(minorc)))(wheelf(majord)(minord)))
+(waveh(hornc(wheelg(major)(minor))(wheelh(majorb)(minorb)))(mount 5 35)(mounth 1 10))))

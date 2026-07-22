@@ -1,0 +1,22 @@
+;Hanuman Patch, by Peter B
+;If your SHNTH is older, please upload a new matrix, so you can use "SCALE" opcode.
+;Also, use the new version of fish, shbobo.net/shbobo.zip
+;the patch demonstrates melodic byte-beats, by anding against magic numbers,
+;for example -88 and -104. then apply them to scale to create 17tet (neutral) melodies.
+{(left(waveb
+(saw(scale
+(and
+(sauce 77(wave(corp) 14 5)) -88
+))
+ 32(bar)
+(sawc(scale
+(and
+(sauceb 74(wavec(corpb) 10 4)) -104
+))
+ 16(barb)))
+ 10(mount 10 100 30 60)
+))
+(right(horn(hornb(horn 80 80) 100 88 44) 79(barc(barc)))(smoke(bard(bard)))
+(waved(major) 1(minor 1 11)))
+
+}

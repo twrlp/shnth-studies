@@ -1,0 +1,31 @@
+
+
+{
+(lights(slave(horn 1(wheel(majord)(majorc))
+)(wheelb(major)(majorb))
+
+))
+
+(left
+(combb
+(right
+(wavef
+(add
+(saltd(hornb(salsa(minor)(corp)) 15
+(pulse(xor(slave)(slaveb(minor)(wheelb)))(salsab(minor)(corpb))))
+ 1(bar))
+(waved(zither(xor(slave)(slavec(minorb)(wheelb)))(salsac(minorb)(corpb)))
+ 2(add(barb)(salsah(minorb)(corp))))
+(comb(salt(smoke(pulseb(xor(slave)(slaved(minorc)(wheelb)))(salsaf(minorc)(corpb))))
+ 15(add(barc)(salsag(minorc)(corp))))
+ 1 69 70)
+(wavec(saw(salsad(minord)(corpb))(salsae(minord)(corp))
+(swoop(xor(slave)(slavee(minord)(wheelb))) 2(wheel)))
+ 2(bard 64 64)))
+
+ 105(corpb))
+)
+
+ 1(corp) 100)
+)
+}

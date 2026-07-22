@@ -1,0 +1,5 @@
+{
+;good device for shtar ring mod...uses hart whammy bar
+(left
+(horn(add(arab(top))(mount -14(bot)))(add(add 120(heart))(mountb 108 58)) -98(bot)))
+}

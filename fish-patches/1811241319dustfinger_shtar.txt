@@ -1,0 +1,26 @@
+;for tuning the shtar in 20/30, that is using those numbers as deno pitch reference for the strings
+;how does a patch act differently in MUL versus ADD?  Look for offsets and low frequency activity.
+;This is basically a 1-4-5-8 tuning in classcial language, a power chord and a power underchord.
+;The strings I gravitated toward were nickel wound 22, plain 16, 14, and 10.
+{(left(slew(dustb) 32 32)
+(fog(dust(bridge 40))(smoke 40)(smoke)(scale(finger)) 20)
+(fogd(dustb)(smoke 10)(smoke) 32 10))(jump(tar 1))
+(right(slewb(dust) 32 44)
+(fogb(dustb(bridge 39))(smoke 10)(smoke)(scale(finger)) 10)
+(fogc(dust)(smoke 10)(smoke) 24 10))}{(left(slew(dustb) 32 32)
+(fog(dust(bridge 40))(smoke 40)(smoke)(scale(finger)) 40)
+(fogd(dustb)(smoke 10)(smoke) 32 20))(jump(tar 1))
+(right(slewb(dust) 32 44)
+(fogb(dustb(bridge 39))(smoke 10)(smoke)(scale(finger)) 40)
+(fogc(dust)(smoke 10)(smoke) 24 20))}
+{(left 5;the five is an offset to give more string "head" in analog mul mode
+(horn(scale(finger)) 40(top(mount 118 111)))
+(hornc 32 20(top(mountb 100 121))))(jump(tar 1))
+(right 5
+(hornb(scale(finger)) 30(bot(mountc 120 111)))
+(hornd 24 20(bot(mountd 121 100))))}{(left 10;the ten is an offset to give more string "head" in analog mul mode
+(horn(scale(finger)) 80(top(mount 118 111)))
+(hornc 32 40(top(mountb 100 121))))(jump(tar 1))
+(right 10
+(hornb(scale(finger)) 80(bot(mountc 120 111)))
+(hornd 24 40(bot(mountd 121 100))))}

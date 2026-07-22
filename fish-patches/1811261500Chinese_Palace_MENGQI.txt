@@ -1,0 +1,46 @@
+;Chinese Palace
+{
+(srate 5)
+(lights
+(add
+(togoe(square(bar) 10) -17 1 2 3 4 5 6 7 8 9 10 11 12 13)
+(togof(square(barc) 10) -79 16 32 48 64 80 96 112 128 144 160 176 192 208)
+)
+)
+(left
+(wave
+(horn
+(add
+(togo(square(bar) 10) 68 24 27 30 36 40 48 54 60 72 80 96 108 120)
+(mul(hornb)(bar 45))
+)
+(add
+(togob(square(barb) 10) 96 48 24 12)
+(mul(hornb)(barb 45))
+)
+(corp)
+(add(string(minor) 13 121 127)(stringb(minorb) 15 120 127))
+)
+(add 10(bar 20)(barb 20))
+(add 40(barc 40)(bard 40))
+)
+)
+(right
+(waveb
+(hornb
+(add
+(togoc(square(bard) 10) -13 120 108 96 80 72 60 54 48 40 36 30 27 24)
+(mul(horn)(bard 45))
+)
+(add
+(togod(square(barc) 10) 124 12 24 48 96)
+(mul(horn)(barc 45))
+)
+(corpb)
+(add(string(minor) 13 121 127)(stringb(minorb) 15 120 127))
+)
+(add 10(barc 20)(bard 20))
+(add 40(bar 40)(barb 40))
+)
+)
+}

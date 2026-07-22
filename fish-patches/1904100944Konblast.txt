@@ -1,0 +1,2 @@
+{(left(reflect(hornd 22(togob(dust 3)(dustb 1 -76) 23 54 -10 38 31 122))(swoop(duste 5) 4 90)))
+(right(comb(reflect(horne 17(togo(dustg 2)(dusth 6) 7 -49 -111 -9 93 -15 78 42 -8))(swoopb(fog(dustf 1) 106 123 -37 28) 6 -94))(mount 79 -126 4) 123 123))}

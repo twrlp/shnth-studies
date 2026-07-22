@@ -1,0 +1,37 @@
+;Minor
+{(lights 1)(jump(major 1))(jump(minorb 2))(jump(majorb 3))
+(jump(majorc 4))(jump(minorc 5))(jump(majord 6))(jump(minord 7))
+(left(right(wave(modo(comb(xor(right(left))(horn(bar)(saw)))(saw(bard)(horn))(corp)(barb)) 33)(barc)(corpb))))};MAJOR
+{(lights 2)(jump(minorb 1))(jump(majorb 2))(jump(majorc 3))
+(jump(minorc 4))(jump(majord 5))(jump(minord 6))(jump(minor 7))
+(left(right(modo(hornh(saw(dustd 6)(corpb -53))(pulsed(sawb(barc) 81) 6)) -30)
+(modo(horng(swoopb(sawh 23(corp -41))(barb)(bar -91))(swoopc(sawg 7 121)(bard -90) 72)) -30)))
+(left(right(wave(modo(comb(xor(right(left))(horn(bard)(saw)))(saw(bar)(horn))(corpb)(corp)) 33)(barb)(corp))))};Minorb
+{(lights 4)(jump(majorb 1))(jump(majorc 2))(jump(minorc 3))
+(jump(majord 4))(jump(minord 5))(jump(minor 6))(jump(major 7))
+(left(wave(saw(salsa(dust(bar))(smoke) 5)(barb)) 5(add(corp)(salsab))))
+(right(waveb(sawb(salsab(dustb(bard))(smoke) 5)(barc)) 5(add(corpb)(salsa))))};MAJORB
+{(lights 8)(jump(majorc 1))(jump(minorc 2))(jump(majord 3))
+(jump(minord 4))(jump(minor 5))(jump(major 6))(jump(minorb 7))
+(srate(salsae(corp -21 14)(corpb 107 86) 10))
+(left
+(wave(saw(salsa(bar)(barb))(salsab(barc)(bard))) 10(corpb 100(right(corp))))
+(waterd(dustb(corpb))(barb 20 4)(corp))
+)
+(right
+(waveb(sawb(salsac(barb)(barc))(salsad(bar)(bard))) 10(corp 100(left(corpb))))
+(waterc(dust(corp))(barc 20 4)(corpb))
+)};MAJORC
+{(srate(barb 14 -17))(lights 16)(jump(minorc 1))(jump(majord 2))(jump(minord 3))
+(jump(minor 4))(jump(major 5))(jump(minorb 6))(jump(majorb 7))
+(left(right(square(wave(modo(comb(xor(right(left))(horn(bar -57 19)(saw(barb 91 -63)(barc 79 44))))(saw(bard 9 23)(horn))(sawb(corp) 62)(corp)) 33)(barc)(corpb))(sawb))))};Minorc
+{(srate(barb 14 -17))(lights 32)(jump(majord 1))(jump(minord 2))(jump(minor 3))
+(jump(major 4))(jump(minorb 5))(jump(majorb 6))(jump(majorc 7))
+(left(waveb(sawb(bar -89(wavec(slave(dustb -13) 69) -46(barc(saucec -45 91))))(barb -76 85))(corp 104)(corpb)))
+(right(wave(saw(bard -81(waved(slave(dust -11) 67) -48(barb(sauced -46 88))))(barc -77 44))(corp 104)(corpb)))};MAJORD
+{(lights 64)(jump(minord 1))(jump(minor 2))(jump(major 3))
+(jump(minorb 4))(jump(majorb 5))(jump(majorc 6))(jump(minorc 7))
+(left(right(square(wave(modo(comb(xor(right(left))(horn(bar)(saw barb barc)))(saw(bard)(horn))(sawb(corp) 62)(corp)) 33)(barc)(corpb))(sawb)))) -87};Minord
+{(lights 128)(jump(minor 1))(jump(major 2))(jump(minorb 3))
+(jump(majorb 4))(jump(majorc 5))(jump(minorc 6))(jump(majord 7))
+(left(right(square(wave(modo(comb(xor(right(left))(horn(barb)(saw barb barc)))(saw(barc)(horn))(sawb(corpb) 33)(corp)) 33)(barc)(corpb))(sawb))))}

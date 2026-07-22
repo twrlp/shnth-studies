@@ -1,0 +1,29 @@
+;Glitch 03
+{(jump(tar 1))(srate 80)
+(lights(mul(togglee) 2)(mul(togglef) 8)(mul(toggleg) 32)(mul(toggleh) 128))
+(togo(minorb)(minorc)(togoe)(togof)(togog)(togoh))
+(togob(square(swoopb(swoopb 1) 20 100) 10) -21 127()())
+(togoc(square(swoopb(swoopb 1) 20 100) 10) 86(salsad)(salsa)()()(salsab)(salsac)()()(salsa)())
+(togod(square(swoopb(swoopc 1) 10 100) 10) 107(salsa)(salsab)()(salsac)(salsad)()(salsa)(salsac)()(salsab)(salsad)())
+(togoe(square(swoop(swoop 1) 80 100) 10) -84(salsa)(salsa)(salsab)(salsab)()()(salsac)(salsac)(salsad)(salsad)()()(salsa)(salsa)()()(salsab)(salsac)()()()()()()(salsa)(salsab)(salsac)(salsad)()()(salsa()))
+(togof(square(swoop(swoop 1) 80 100) 10) -125(salsa)(salsa)()()(salsa)(salsab)()()(salsab)(salsab)()()(salsab)(salsac)()()(salsac)(salsac)()()(salsac)(salsad)()()(salsad)(salsad)()()(salsad)(salsa)()())
+(togog(square(swoop(swoop 1) 80 100) 10) -95(salsa)(salsab)(salsac)(salsad)()()(salsa)(salsab)(salsac)(salsad)()()(salsa)(salsab)(salsac)(salsad)()()(salsa)(salsac)(salsab)(salsad)()()(salsa)(salsac)(salsab)(salsad)()()(salsad)(salsac)(salsab)())
+(togoh(square(swoop(swoop 1) 80 100) 10) 59(salsa)(salsa)(salsab)(salsab)()()(salsac)(salsac)(salsad)(salsad)()()(salsa)(salsa)()()(salsab)(salsac)()()()()()()(salsa)(salsab)(salsac)(salsad)()()(salsa)())
+(salsa(minor)(smoke))(salsab(minor)(smokeb))(salsac(minor)(smokec))(salsad(minor)(smoked))
+(left(right
+(salt
+(add
+(togglee(major)(togo))
+(horne(bar)(short 12 64)(togglee))
+(togglef(majorb)(horn(dust 50 80)(sawc 127 20)(togo)))
+(toggleg(majorc)(hornd 80(add 50(slew(togo) 120(togod))) 120))
+(sauce(bard 50)(smoke(corp 30)))
+(water(dustb(barb))(smokeb 5)(smokec) 10)
+(mul(waterb(minord)(waterb -5)(smokeb))(toggleh(majord) 8)
+)
+)
+ 120
+(corpb)
+)
+))
+}

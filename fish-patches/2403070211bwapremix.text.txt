@@ -1,0 +1,11 @@
+{(srate(short 22(corpb)))
+(right(saltb(leakb(combb(comb(left
+(horn(wheelb(barb)(barc)) 64(bar 40))
+(combc(hornb 16 64(barb 100)) 1 60 125)
+(hornc 16 64(barc))
+(hornd 17 64(bard))) 2 -124(corp(corpb) 127)) 3 -48 125)(corp)) 57(corpb))
+(leakc(waveb(combd(left
+(saw 32 64(bar 40))
+(combc(sawb 16 64(barb 62)) 1 60 125)
+(sawc(wheelc(bard)(bar)) 64(barc))
+(leakd(sawd(wheeld(minorb)(minorc)) 64(bard))(barb))) -41 -88 104) 41(corp))(corpb)))}

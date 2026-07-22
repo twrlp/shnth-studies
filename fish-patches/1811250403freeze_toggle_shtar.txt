@@ -1,0 +1,7 @@
+;bb
+{(left(wave(saw(scaleb(melody(toggle(brass)(add(finger)))(top))) 82(add(slewb(heart -120) 120 1)(mountb(bot) -71 80 30))) 100(bot) 70))
+
+
+(right(waveb(sawb(scale(melodyb(toggleb(steel)(add(finger)))(top))) 66(add(slew(heart -120) 120 1)(mount(bot) -71 80 30))) 70(bot) 85))};bb
+{(right(wave(sawb(scalec(melodyb(togglec(steel)(add(finger)))(top))) 55(add(slewc(heart -120) 60 60)(mountc(bot) 60 90 20))) 120(bot) 70))
+(left(wave(saw(scaleb(melody(toggle(brass)(add(finger)))(top))) 82(add(slewb(heart -120) 120 1)(mountb(bot) -71 80 30))) 100(bot) 80))}

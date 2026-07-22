@@ -1,0 +1,19 @@
+;Meng Shnth Sequencer
+{(salsa(major)(corp -128))(salsab(majorb)(corp -128))(salsac(majorc)(corp -128))(salsad(majord)(corp -128))
+(togo(square(swoop(swoop 1) 80 100) 10)(salsa)(salsa)(salsa)(salsa)(salsab)(salsab)(salsab)(salsab)(salsac)(salsac)(salsac)(salsac)(salsad)(salsad)(salsad))
+(togob(square(swoopb(swoopb 1) 40 100) 10)(salsa)(salsab)(salsac)(salsad)(salsa)(salsab)(salsac)(salsad)(salsa)(salsab)(salsac)(salsad)(salsa)(salsab)(salsac))
+(dust(bar 50))(dustb(barb 80))(dustc(barc 80))(dustd(bard 60))
+(left(right
+(wave
+(add
+(horn(togo)(add 100(mul(saw)(corpb)(dust)))(toggle(minor) 80))
+(saw(togo)(add 100(mul(square(sawb(togo) 100)(corpb -90))(corpb)(dustb)))(toggleb(minorb) 80))
+(square(sawb(togo)(add 50(mul(water)(corpb)(dustc))))(mount 50 10 10)(togglec(minorc) 80))
+(water(square(togo) 10)(short() 50)(add(togo)(mul(horn)(corpb)))(toggled(minord) 127))
+(dustd)
+)
+ 80
+(togob)
+)
+))
+}

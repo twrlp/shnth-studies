@@ -1,0 +1,57 @@
+{
+;; cavepainting
+(lights 1)
+(srate 16)
+(jump(major 1))
+(left(right
+(horn 24 24(bar))
+(hornb 27 24(barb))
+(hornc 18 24(barc))
+(hornd 32 24(bard))
+(water(dust 2)(corp)(corpb))
+(wave(smoke 10)(salsa(dust)(smoke)) 20 2)
+))
+}
+{
+;; crankengine
+(lights 2)
+(jump(major 1))
+(srate 16)
+(togo(dust 1)(dustb 2) 1 2 1 3)
+(togob(dustb)(dust) 2 3 1 3)
+(left(right
+(water(horn(togo) 50) 8 10)
+(waterb(hornb(togob) 59) 10 33 100)
+(hornc(sauce 4(hornd 1 90 40)) 40(bar))
+(smoke(barb 3))
+(horne 24 25(barc))
+(hornf 23 25(bard))
+))
+}
+{
+;; modemswamp
+(lights 4)
+(jump(major 1))
+(srate 16)
+(togo(horn(corp)(corpb)) 83 12 24 9)
+(left(right
+(mul(togo(bar))(bard))
+(hornb(togo)(barc 40 10)(barb))
+))
+}
+{
+;; nicerug
+(lights 8)
+(jump(major 1))
+(srate 16)
+(togo(dust 10)(dustb 5) 12 32 28 38 24)
+(togob(dustc 10)(dustd 5) 26 18 24 36)
+(left(right
+(horn(togo) 24)
+(hornb(togob) 24)
+(saw 12 24(bar))
+(sawb 8 24(barb))
+(sawc 18 24(barc))
+(sawd 6 24(bard))
+))
+}

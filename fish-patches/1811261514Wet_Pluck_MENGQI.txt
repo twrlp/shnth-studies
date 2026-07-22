@@ -1,0 +1,8 @@
+;Wet Pluck
+{(right
+(string(bar 127)(add 5(sauceb(corp -64)(sauce 127(string -88)))) 80 127(slew(toggle(minor) 127) 5 5))
+(mul(slewb(toggleb(minorb) 127) 5 5)(water(barb 127)(short() 50)(add(corp 100)(sauced -50)))))
+(left
+(stringb(bard 127)(add 5(sauced(corpb -128)(saucec 127(stringb -60)))) 120 127(slewd(toggled(minord) 127) 5 5))
+(mul(slewc(togglec(minorc) 127) 5 5)(waterb(bard 127)(short() 50)(add(corpb 100)(sauceb -50))))
+)}

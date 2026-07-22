@@ -1,0 +1,14 @@
+
+ 
+ 
+ {(lights 8) 
+ (right 
+ (wave (comb (sauce 2 (wind)) 1 (slew (saucee 2 (smoke 5 89)) 10 10) 120) 120 (slew (smoke 40 60) 20 20)) 
+ (waved (combd (sauced 2 (wind)) 1 (slewf (saucef 2 (smokef 5 126)) 10 10) 120) 120 (slewc (smokec 40 60) 20 20)) 
+) 
+ 
+ (left 
+ (waveb (combb (sauceb 2 (wind)) 1 (slewe (sauceg 2 (smokee 5 106)) 10 10) 120) 120 (slewd (smoked 40 60) 20 20)) 
+ (wavec (combc (saucec 2 (wind)) 1 (slewb (sauceh 2 (smokeb 5 117)) 10 10) 120) 120 (slewb (smokeb 40 60) 20 20)))} 
+ 
+ 

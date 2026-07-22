@@ -1,0 +1,32 @@
+;Sexp As Opcode
+{
+(jump(tar 1))
+(lights 2)
+(left(left(right(right
+((bar 9 wave)
+((bard 14 water)
+(barb 64(barc 64))
+(corp)
+(barb)
+)
+(barc)
+(corpb)
+)
+))))
+}
+{
+(jump(tar 1))
+(lights 4)
+(left(left(right(right
+((bar 9 salt)
+((bard 8 haze)
+(dust(bar))
+(barb)
+(barc)
+(bard)
+)
+(corp)
+(corpb)
+)
+))))
+}

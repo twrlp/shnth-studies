@@ -1,0 +1,10 @@
+{
+(srate(slew(tar 80 16) 2 2))
+(lights(slew))
+(left(right
+(horn(comb(barb) 1 120) 24(bar))
+(water(dust(barb 20)) 15(barb))
+(zitherb(dustb 4)(barc 40 60)(barc))
+(wave(sawc(salsa(dust)(smoke) 6) 34(bard)) 100(bard 40))
+))
+}

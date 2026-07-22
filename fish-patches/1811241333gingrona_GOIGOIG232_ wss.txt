@@ -1,0 +1,3 @@
+;spamcheck
+
+(left(horn(dust -28(finger)) 78))

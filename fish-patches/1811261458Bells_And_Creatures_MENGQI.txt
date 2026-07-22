@@ -1,0 +1,12 @@
+;Bells And Creatures
+{(jump(tar 1))
+(srate(slew(sauceb(corp 127)(sauce 127(water)) 120 5) 127(corpb -128)))
+(left(left
+(water(dust(bar 50))(short() 25) 38)
+(fog(dustb(barb 50)) 10(add 85(fog -33))(mul 78(swamp -22)) 89)
+(wave(wind) 15(corpb -120)(corp))
+))
+(right(right
+(waterb(dustd(bard 50))(short() 25) 65)
+(swamp(dustd(bard) 40) 13(add 100(swamp -90))(add 100(saucec 127(waterb)))(mul 110(fog -33)))
+(salt(wind) 10(corpb -120)(corp))))}

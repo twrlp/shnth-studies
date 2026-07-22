@@ -1,0 +1,2 @@
+(left(hornb(mul(hornc)(corp) -112)(salsab(barb)(hornf))(bar))(horne(salsaf(duste 7)(smokeb))(salsag(dustf 4)(smokeg))(barb)))
+(right(hornc(salsac(barc)(horne))(mul hornb(corpb))(bard))(hornf(salsad(dustb 2)(smokef))(salsae(dustc 22)(smokee))(barc)))

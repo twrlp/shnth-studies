@@ -1,0 +1,58 @@
+;Dial A Number
+{
+(jump(tar 1))
+(left(right
+(fog
+(dust(barb))
+(add 20(fog -20))
+ 120
+(add(bard)(fog 80(bar -54 84)(salsa(minord)(smoke))(salsa(minor)(smokeb))))
+(add 50(fog -20 2 4 11))
+)
+))
+}
+{
+(jump(tar 1))
+(left(right
+(fog
+(dust(bar))
+(add 20(fog -20))
+ 120
+(add 120(fog 80))
+(add 50(fog -20 2 4 11))
+)
+(fog
+(dust(bar))
+(add 20(fog -20))
+(fog -94)
+(add 120(fog 80))
+(add 50(fog -20 2 4 11))
+)
+))
+}
+{
+(jump(tar 1))
+(left(right
+(fog
+(dust(bar))
+(add 20(fog -20))
+ 120
+(add 120(fog 80))
+(add 50(fog -20 2 4 11))
+)
+(fog
+(dust(bar))
+(add -80(fog -120))
+(fog -34)
+(add 120(fog 80))
+(add 50(fog -20 2 4 11))
+)
+(fog
+(dust(bar))
+(add -80(fog -120))
+(fog -34)
+(add 120(fog 80))
+(add 50(fog -20 2 4 11))
+)
+))
+}

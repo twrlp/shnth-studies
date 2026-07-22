@@ -1,0 +1,21 @@
+
+{(left(right
+(waveb(wave(wind) 2(water(dust(bar))(corp 62)(barb 45)))(dustb(corp))(dust 2))
+(waterb(dustd(sauce 67(barc)))(slew(bard 123) 2 3)(barc) 55)))(srate(togo(minor) 1(and(corp)(corpb))))(jump(minord 1))(lights(and(corp)(corpb)))};speak
+{(left(right
+(waveb(combb(wind) 1 125 125)(dustg(barb))(dusth(barc)))
+(waterb(dustd(sauce 67(barc)))(slew(bard 123) 2 3)(barc) 99))
+)(srate(and(wind)(dustf(bar))))(jump(minord 1))(lights(and(corp)(corpb)))};white
+{(left(right
+(smoke(mount(corpb) 99 12))
+(wave(wind) 2(water(dust(bar))(corp 62)(barb 45)))
+(waterb(dustd(sauce 67(barc)))(slew(bard 123) 2 3)(barc) 55)))(srate(togo(minor) 1(and(corp)(corpb))))(jump(minord 1))(lights(and(corp)(corpb)))};just
+{(left(right(wind)))(jump(minord 1))(lights(wind))};wavefun1
+{(left(right
+(comb(wave(wind)(dust 2 99)(slew(bar 90 123) 2 2) 66) 23 126 124)
+(combb(waveb(wind)(dustb 3 77)(slewb(barb 84 -106) 2 2) 66) 16 99 126)
+(combc(wavec(wind)(dustc 2 64)(slewc(barc -25 30) 2 3) 68) 3 126 123)
+(combd(waved(wind)(dustd 3 34)(slewd(bard -85 40) 2 4) 77) 1 126 99)
+(water(duste 23)(barb 35 3)(bar) 55)
+(fogc(dustf(bard))(barc) 66(sauce 52(smoke))(sauceb 111(smokeb)) 99)
+))(jump(minord 1))(lights(wind))}

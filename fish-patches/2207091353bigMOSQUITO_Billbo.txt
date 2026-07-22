@@ -1,0 +1,1 @@
+(left((hornb 13 -30)(bar)))(right((hornb(waterb -69(corpb) 75)(barc))(bard)))

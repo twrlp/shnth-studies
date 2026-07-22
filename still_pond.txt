@@ -1,0 +1,44 @@
+; Misty Shallows
+; pad-like strings with resonant water washes
+; bar a = right pitch (with glide), bar b = left pitch (with glide)
+; bar c = water ring frequency (independent of string pitch)
+; bar d = drip density (up = more drips, down = sparse/silent)
+; corp a = water resonance (up = glassy/ringy, down = muted/soft)
+; corp b = string decay (up = long pad sustain, down = short pluck)
+; minor = extra right pluck, major = extra left pluck
+{
+  (right
+    (add
+      (string (add (dust (add 10 (bard 60))) (minor))
+              4
+              (add 70 (slew (bar 50) 20 20))
+              (add 110 (corpb 15))
+              80)
+      (wave
+        (water (dustb (add 6 (bard 40)))
+               (add 60 (corp 60))
+               (add 50 (barc 50))
+               90)
+        (add 80 (corp 40))
+        (add 50 (barc 40))
+        70)
+    )
+  )
+  (left
+    (add
+      (stringb (add (dustc (add 10 (bard 60))) (major))
+               4
+               (add 75 (slewb (barb 50) 20 20))
+               (add 110 (corpb 15))
+               80)
+      (waveb
+        (waterb (dustd (add 6 (bard 40)))
+                (add 60 (corp 60))
+                (add 50 (barc 50))
+                90)
+        (add 80 (corp 40))
+        (add 50 (barc 40))
+        70)
+    )
+  )
+}

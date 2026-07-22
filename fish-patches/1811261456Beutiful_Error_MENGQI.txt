@@ -1,0 +1,45 @@
+;Beautiful Error
+{
+(jump(tar 1))(srate(togo(minor)(minord) 50 66 100 13 -64 -14 33 75))
+(left(right
+(fog
+(dust(barb))
+(add(minorc)(fog -20))
+ 120
+(add 120(fog 80))
+(add 50(fog -20(bard) 4 11))
+)(fog
+(dust(barb))
+(add 20(fog(barb)))
+(fog -94)
+(add 120(fog 80))
+(add 50(fog -20 2 -86 11))
+)
+))
+}
+{
+(jump(tar 1))
+(left(right
+(fog
+(dust(bar))
+(add 20(fog -20))
+ 120
+(add 120(fog 80))
+(add 50(fog -20 2 4 11))
+)
+(fog
+(dust(bar))
+(add -80(fog -120))
+(fog -34)
+(add 120(fog 80))
+(add 50(fog -20 2 4 11))
+)
+(fog
+(dust(bar))
+(add -80(fog -120))
+(fog -34)
+(add 120(fog 80))
+(add 50(fog -20 2 4 11))
+)
+))
+}

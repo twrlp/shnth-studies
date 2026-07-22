@@ -1,0 +1,10 @@
+(left(right(comb(combb(combc(combd
+(waveb(togod
+((mountb 49 127))
+(minor)
+(saw 11 64)
+(waterc(sawg) 1(salsab(dustf 12)(smokeb)))
+(hazeb(sawg 1 127) 99 54 101 127)
+(hornb(hornc -115 -123) -24)
+) 2(mountc 22 44)) 1 108 54(mul(swoopb(dustg 2) 65 12))) 1 78 73) 1 98 83) 1 127 124)
+))

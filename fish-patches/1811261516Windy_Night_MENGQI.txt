@@ -1,0 +1,22 @@
+;	Windy Night
+{
+(jump(tar 1))
+(srate 6)
+(lights(togo))
+(togo(major) -87 38 43 48)
+(togoc(minor) -21 81 90 100)
+(togob(minorb) -21(swoop(swoop 1) 15 50(togof))(swoop(swoop 1) 5 50(togof)) 64)
+(togod(majord)(minord)(short 71 160)(short 85 160)(short 95 160))
+(togoe(minorc) -84 120 100 80 60)
+(togof(majorb) 41 30 50 70 90 110)
+(left(waved(fogb(dustb(corp -50))(add 10(fogb -15))(add 95(fogb -36))(togoc) 52 80) 50(corp -50)))
+(right(wavec(fog(dust(corp -50))(add 10(fog -10))(add 89(fog -33))(togoc) 52 80) 50(corp -50)))
+(left(right
+(waveb(smoke) 120(corpb -15) 30)
+(wave(add
+(water(square(bar) 45)(short 25)(togo) 80)
+(waterb(square(barb) 45)(short() 25) 57 80)
+(waterc(square(barc) 45)(short() 25) 63 80)
+(waterd(square(bard) 45)(short() 25)(togod) 80)
+)(togoe)(add 20(togob)))))
+}

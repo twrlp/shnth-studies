@@ -1,0 +1,105 @@
+;too_much_classy
+;1-12-21 - michal cab
+; tar/red button - changing presets
+; bars - horns
+; minor b. - saws
+; major b. - strings
+
+;&gt;&gt;&gt;1
+{
+(srate 1)
+(lights 3)
+
+(left
+(horn 48 30(bar))
+(hornb 96 30(barb))
+(saw 64 64(minor 9))
+(sawb 68 64(minorb 9))
+(string(major) 5 60 120)
+(stringb(majorb) 5 50 120)
+)
+(right
+(hornc 148 30(barc))
+(hornd 196 30(bard))
+(sawc 76 64(minorc 9))
+(sawd 85 64(minord 9))
+(stringc(majorc) 5 40 120)
+(stringd(majord) 5 30 120)
+)
+(jump(tar 1))
+}
+
+;&gt;&gt;&gt;2
+{
+(srate 1)
+(lights 12)
+
+(left
+(horn 40 30(bar))
+(hornb 45 30(barb))
+(saw 32 64(minor 9))
+(sawb 34 64(minorb 9))
+(string(major) 5 80 120)
+(stringb(majorb) 5 75 120)
+)
+
+(right
+(hornc 48 30(barc))
+(hornd 54 30(bard))
+(sawc 38 64(minorc 9))
+(sawd 43 64(minord 9))
+(stringc(majorc) 5 60 120)
+(stringd(majord) 5 59 120)
+)
+(jump(tar 1))
+}
+
+;&gt;&gt;&gt;3
+{
+(srate 1)
+(lights 48)
+
+(left
+(horn 36 30(bar))
+(hornb 40 30(barb))
+(saw 64 64(minor 9))
+(sawb 68 64(minorb 9))
+(string(major) 5 60 120)
+(stringb(majorb) 5 50 120)
+)
+
+(right
+(hornc 46 30(barc))
+(hornd 48 30(bard))
+(sawc 76 64(minorc 9))
+(sawd 85 64(minord 9))
+(stringc(majorc) 5 40 120)
+(stringd(majord) 5 30 120)
+)
+(jump(tar 1))
+}
+
+;&gt;&gt;&gt;4
+{
+(srate 1)
+(lights 192)
+
+(left
+(horn 32 30(bar))
+(hornb 36 30(barb))
+(saw 32 64(minor 9))
+(sawb 34 64(minorb 9))
+(string(major) 5 80 120)
+(stringb(majorb) 5 75 120)
+)
+
+(right
+(hornc 40 30(barc))
+(hornd 48 30(bard))
+(sawc 38 64(minorc 9))
+(sawd 43 64(minord 9))
+(stringc(majorc) 5 60 120)
+(stringd(majord) 5 59 120)
+)
+(jump(tar 1))
+}

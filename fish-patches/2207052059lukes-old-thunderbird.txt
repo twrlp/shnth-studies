@@ -1,0 +1,18 @@
+(dust(bar 65 3))
+(dustb(barb 70 4))
+(dustc(barc 70 4))
+(dustd(bard 68 6))
+;Blinkenlights
+(lights(salsae(xor(xor(dust)(dustb))(xor(dustc)(dustd)))(smokee)))
+;Low pings
+(left
+(water(dust) 1(return(salsa(dust)(smoke)) 13 127 6))
+(waterb(dustb) 1(return(salsab(dustb)(smokeb)) 13 127 23))
+)
+;High pings
+(right
+(waterc(dustc) 1(return(salsac(dustc)(smokec)) 26 127 37))
+(waterd(dustd) 1(return(salsad(dustd)(smoked)) 26 127 51))
+)
+;Delay experiment
+(pan(sauce(corp)(and(waterc)(waterd)))(slew(corpb) 120 122))

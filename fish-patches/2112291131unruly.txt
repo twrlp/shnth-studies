@@ -1,0 +1,30 @@
+{
+;; burper
+;; kinda benjolin (clicks)
+;; minor/minord navigate
+(lights 1)
+(jump(minord 1)(minor(negwon)))
+(left(wave(saw(salsa(dust(bar))(smoke) 5)(barb)) 5(add(corp)(salsab))))
+(right(waveb(sawb(salsab(dustb(bard))(smoke) 5)(barc)) 5(add(corpb)(salsa))))
+}
+{
+;; croaker
+;; kinda benjolin (tones)
+;; minor/minord navigate
+(lights 2)
+(jump(minord 1)(minor(negwon)))
+(left(wave(saw(salsa(dust(bar))(smoke) 65)(barb 24)) 5(add(corp)(salsab))))
+(right(waveb(sawb(salsab(dustb(bard))(smoke) 65)(barc 24)) 5(add(corpb)(salsa))))
+}
+{
+;; whistle in the wind
+;; wind =&gt; burper
+;; try speaker feedback but be careful!
+;; minor/minord navigate
+(lights 4)
+(jump(minord 1)(minor(negwon)))
+(salsa(dust(bar 60))(smoke) 65)
+(salsab(dust(bard 60))(smoke) 65)
+(left(wave(wind)(barb)(add(corp)(salsab))))
+(right(waveb(wind)(barc)(add(corpb)(salsa))))
+}

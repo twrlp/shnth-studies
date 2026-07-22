@@ -1,0 +1,1 @@
+(left(right(horng 127 72(bar))(hornh 121 22(barb))(horn -128 23(barc))(hornb 127 16(bard))))(srate(mul(sawe(corp) 64) 127(corpb)))

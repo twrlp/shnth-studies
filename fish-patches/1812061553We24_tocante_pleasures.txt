@@ -1,0 +1,19 @@
+{;i wanted to play around with the clusters of the tocante tuning, first with your e6 and e12 series
+;and the two flavors of e24 of which i have deemed “tocanteyellow” and “tocanteblue”,
+;for i wanted to see what types of “layouts” i could derive by eschewing the series/parallel logics,
+;and organizing a more “hardcore” layout that rejects the tocante series/parallel paradigm
+(ladder(heart 12 12)
+;tocante scale
+ 160 150 130 110 100 91 75 68 62
+ 51 47 43
+)
+
+(ladderb(heart 12 12)
+;tocante scale
+ 43 36 33 30 24 22 20 16 15 13 11 10
+)
+(left
+(horn 64(ladder)(bridge)))
+
+(right(hornb 64(ladderb)(bridge)))
+}

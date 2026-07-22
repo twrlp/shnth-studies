@@ -1,0 +1,74 @@
+;Glitch 02
+{(jump(tar 1))
+(srate 1)
+(lights
+(mul(toggle) 1)
+(mul(toggleb) 4)
+(mul(togglec) 16)
+(mul(toggled) 64)
+(mul(togglee) 2)
+(mul(togglef) 8)
+(mul(toggleg) 32)
+(mul(toggleh) 128)
+)
+(togo(square(swoop(swoop 1) 80 100) 10)(toggle)(toggle)(toggleb)(toggleb)()()(toggled)(toggled)(togglec)(togglec)()()(togglec)(togglec)()()(toggled)(toggled)()()()()()()(toggled)(togglec)(toggleb)(toggle)()()(toggle))
+(togob(square(swoopb(swoopb 1) 20 100) 10) 127()())
+(togoc(square(swoopb(swoopb 1) 20 100) 10)(toggled)(toggle)()()(toggleb)(togglec)()()(toggle)())
+(togod(square(swoopb(swoopc 1) 10 100) 10)(toggle)(toggleb)()(toggled)(togglec)()(toggle)(togglec)()(toggleb)(toggled)())
+(toggle(minor)(salsa(square(swoope(swoope 1) 1 20) 10)(smoke)))
+(toggleb(minorb)(salsab(square(swoopf(swoopf 1) 1 40) 10)(smokeb)))
+(togglec(minorc)(salsac(square(swoopg(swoopg 1) 1 80) 10)(smokec)))
+(toggled(minord)(salsad(square(mount 10 100) 10)(smoked)))
+(left(right
+(salt
+(add
+(togglee(major)(togo))
+(horne
+(bar)
+(short 12 64)
+(togglee)
+)
+(horne
+(salsa(dustd(bar) 10)(smoke))
+ 20
+(hornf(salsab(square(bar) 10)(smokeb 50)) 20)
+)
+(togglef
+(majorb)
+(horn
+(dust 50 100)
+(hornc 120 5)
+(togo)
+)
+)
+;([toggle g] ([major c]) ([wave a]
+;	([togo c])
+;	50
+;	([togo b])
+;))
+(toggleg(majorc)(hornd
+(short 26 80)
+(add 50(slew(togo) 120(togod)))
+ 120
+))
+(sauce(bard 50)(smoke(corp 30)))
+(water
+(dustb(barb))
+(smokeb 5)
+(smokec)
+ 15
+)
+(mul
+(waterb
+(dustc(barc))
+(waterb -5)
+(smokeb)
+)
+(toggleh(majord) 8)
+)
+)
+ 120
+(corpb)
+)
+))
+}

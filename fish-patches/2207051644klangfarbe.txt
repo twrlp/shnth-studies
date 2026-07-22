@@ -1,0 +1,64 @@
+{
+;; klangfarbe: "sound-color"
+;; (tar) resamples pitches, (bar) wiggles pitch
+;; (minor) (minord) change situations
+(srate 12)
+(lights 1)
+(jump(minorb 1)(minorc 2)(minord 3))
+(left
+(horn(add(salsa(tar)(smoke) 20 20)(bar 10)) 14(mount(salsa) 30 60 20))
+(hornb(add(salsab(tar)(smoke) 20 20)(barb 10)) 14(mountb(salsab) 35 60 20))
+)
+(right
+(hornc(add(salsac(tar)(smoke) 20 20)(barc 10)) 14(mountc(salsac) 32 60 20))
+(hornd(add(salsad(tar)(smoke) 20 20)(bard 10)) 14(mountd(salsad) 29 60 20))
+)
+}
+{
+;; klangfarbefm: "sound-color" with modulation
+;; (tar) resamples pitches, (bar) wiggles pitch
+;; (minor) (minord) change situations
+(srate 12)
+(lights 2)
+(jump(minor(negwon))(minorc 1)(minord 2))
+(left
+(horn(add(salsa(tar)(smoke) 20 20)(hornd 4)(bar 10)) 14(mount(salsa) 30 60 20))
+(hornb(add(salsab(tar)(smoke) 20 20)(hornc 4)(barb 10)) 14(mountb(salsab) 35 60 20))
+)
+(right
+(hornc(add(salsac(tar)(smoke) 20 20)(hornb 4)(barc 10)) 14(mountc(salsac) 32 60 20))
+(hornd(add(salsad(tar)(smoke) 20 20)(horn 4)(bard 10)) 14(mountd(salsad) 29 60 20))
+)
+}
+{
+;; klangfarbesaw: "sound-color" with sawtooth
+;; (tar) resamples pitches, (bar) wiggles pitch
+;; (minor) (minord) change situations
+(srate 12)
+(lights 4)
+(jump(minor(negwon 2))(minorb(negwon))(minord 1))
+(left
+(saw(add(salsa(tar)(smoke) 20 20)(bar 10)) 14(mount(salsa) 30 60 20))
+(sawb(add(salsab(tar)(smoke) 20 20)(barb 10)) 14(mountb(salsab) 35 60 20))
+)
+(right
+(sawc(add(salsac(tar)(smoke) 20 20)(barc 10)) 14(mountc(salsac) 32 60 20))
+(sawd(add(salsad(tar)(smoke) 20 20)(bard 10)) 14(mountd(salsad) 29 60 20))
+)
+}
+{
+;; klangfarbefmsaw: "sound-color" with sawtooth and modulation
+;; (tar) resamples pitches, (bar) wiggles pitch
+;; (minor) (minord) change situations
+(srate 12)
+(lights 8)
+(jump(minor(negwon 3))(minorb(negwon 2))(minorc(negwon)))
+(left
+(saw(add(salsa(tar)(smoke) 20 20)(sawd 4)(bar 10)) 14(mount(salsa) 30 60 20))
+(sawb(add(salsab(tar)(smoke) 20 20)(sawc 4)(barb 10)) 14(mountb(salsab) 35 60 20))
+)
+(right
+(sawc(add(salsac(tar)(smoke) 20 20)(sawb 4)(barc 10)) 14(mountc(salsac) 32 60 20))
+(sawd(add(salsad(tar)(smoke) 20 20)(saw 4)(bard 10)) 14(mountd(salsad) 29 60 20))
+)
+}
